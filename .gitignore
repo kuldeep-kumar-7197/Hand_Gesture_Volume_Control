@@ -1,0 +1,7 @@
+
+myenv/
+myenv312/
+__pycache__/
+tempCodeRunnerFile.py
+*.pyc
+.env
